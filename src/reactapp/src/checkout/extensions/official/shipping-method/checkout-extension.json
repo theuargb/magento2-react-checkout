@@ -1,0 +1,1 @@
+{"id":"official.shipping-method","version":"2.0.0","checkoutCompatibility":"^2.0.0","source":"friends-of-hyva/magento2-react-checkout@v2/checkout-shipping-method","entries":[{"id":"official.shipping-method.block","type":"slot","component":"./ShippingMethodBlock.jsx","slot":"checkout.main","order":400,"provides":"shipping-method"}]}

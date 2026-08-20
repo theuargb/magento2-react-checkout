@@ -3,6 +3,8 @@ import React, { useMemo } from 'react';
 import CartItemsMemorized from './CartItemsMemorized';
 import { CART_ITEMS_FORM } from '../../config';
 import useFormikMemorizer from '../../hook/useFormikMemorizer';
+import useItemsCartContext from './hooks/useItemsCartContext';
+import { _objToArray } from '../../utils';
 
 /**
  * Entry point Cart Items Form Section
@@ -18,6 +20,11 @@ import useFormikMemorizer from '../../hook/useFormikMemorizer';
  */
 function CartItemsForm() {
   const formikSectionData = useFormikMemorizer(CART_ITEMS_FORM);
+  const { cartItems: cartItemsById } = useItemsCartContext();
+  const cartItems = useMemo(
+    () => _objToArray(cartItemsById),
+    [cartItemsById]
+  );
 
   const cartItemsFormikData = useMemo(
     () => ({
@@ -28,7 +35,12 @@ function CartItemsForm() {
     [formikSectionData]
   );
 
-  return <CartItemsMemorized formikData={cartItemsFormikData} />;
+  return (
+    <CartItemsMemorized
+      cartItems={cartItems}
+      formikData={cartItemsFormikData}
+    />
+  );
 }
 
 export default CartItemsForm;

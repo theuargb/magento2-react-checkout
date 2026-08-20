@@ -1,4 +1,5 @@
 import React from 'react';
+import { arrayOf, shape } from 'prop-types';
 
 import Card from '../common/Card';
 import ToggleBox from '../common/ToggleBox';
@@ -7,13 +8,12 @@ import NoItemsInfoBox from './components/NoItemsInfoBox';
 import CartItemsFormManager from './components/CartItemsFormManager';
 import { __ } from '../../i18n';
 import { formikDataShape } from '../../utils/propTypes';
-import useItemsCartContext from './hooks/useItemsCartContext';
 
-const CartItemsMemorized = React.memo(({ formikData }) => {
-  const { cartItemsAvailable } = useItemsCartContext();
+function CartItemsMemorized({ formikData, cartItems }) {
+  const cartItemsAvailable = cartItems.length > 0;
 
   return (
-    <CartItemsFormManager formikData={formikData}>
+    <CartItemsFormManager cartItems={cartItems} formikData={formikData}>
       <Card classes={cartItemsAvailable ? '' : 'opacity-75'}>
         <ToggleBox show title={__('Product Details')}>
           {cartItemsAvailable ? <CartItemList /> : <NoItemsInfoBox />}
@@ -21,9 +21,10 @@ const CartItemsMemorized = React.memo(({ formikData }) => {
       </Card>
     </CartItemsFormManager>
   );
-});
+}
 
 CartItemsMemorized.propTypes = {
+  cartItems: arrayOf(shape({})).isRequired,
   formikData: formikDataShape.isRequired,
 };
 

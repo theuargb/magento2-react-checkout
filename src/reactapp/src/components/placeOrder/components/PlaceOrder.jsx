@@ -35,7 +35,7 @@ function PlaceOrder() {
   const { executeBeforePlaceOrderActions } = useCheckoutFormContext();
   const { setMessage, setErrorMessage, setPageLoader } =
     usePlaceOrderAppContext();
-  const { values, errors, dirty, setFieldTouched } = formikData;
+  const { values, dirty, setFieldTouched, validateForm } = formikData;
   const focusActions = { setFieldTouched };
 
   const handlePerformPlaceOrder = async () => {
@@ -45,7 +45,12 @@ function PlaceOrder() {
       return;
     }
 
-    if (hasLoginErrors(errors)) {
+    // Formik updates errors asynchronously while sections register and
+    // reinitialize. Validate the values being submitted instead of using an
+    // errors snapshot from a previous render.
+    const validationErrors = await validateForm(values);
+
+    if (hasLoginErrors(validationErrors)) {
       const customerWantsToSignIn = _get(values, customerWantsToSignInField);
       setErrorMessage(
         __(
@@ -54,35 +59,39 @@ function PlaceOrder() {
             : 'Please provide your email address.'
         )
       );
-      focusOnFormErrorElement(LOGIN_FORM, errors, focusActions);
+      focusOnFormErrorElement(LOGIN_FORM, validationErrors, focusActions);
       return;
     }
 
-    if (hasShippingAddressErrors(errors)) {
+    if (hasShippingAddressErrors(validationErrors)) {
       setErrorMessage(__('Please provide your shipping address information.'));
-      focusOnFormErrorElement(SHIPPING_ADDR_FORM, errors, focusActions);
+      focusOnFormErrorElement(
+        SHIPPING_ADDR_FORM,
+        validationErrors,
+        focusActions
+      );
       return;
     }
 
-    if (hasBillingAddressErrors(errors, values, isVirtualCart)) {
+    if (hasBillingAddressErrors(validationErrors, values, isVirtualCart)) {
       setErrorMessage(__('Please provide your billing address information.'));
-      focusOnFormErrorElement(BILLING_ADDR_FORM, errors, focusActions);
+      focusOnFormErrorElement(BILLING_ADDR_FORM, validationErrors, focusActions);
       return;
     }
 
-    if (hasShippingMethodErrors(errors)) {
+    if (hasShippingMethodErrors(validationErrors)) {
       setErrorMessage(__('Please select your shipping method.'));
       scrollToElement(SHIPPING_METHOD);
       return;
     }
 
-    if (hasPaymentMethodErrors(errors)) {
+    if (hasPaymentMethodErrors(validationErrors)) {
       setErrorMessage(__('Please select your payment method.'));
       scrollToElement(PAYMENT_METHOD_FORM);
       return;
     }
 
-    if (hasTermsAndConditionsAgreed(errors)) {
+    if (hasTermsAndConditionsAgreed(validationErrors)) {
       setErrorMessage(__('Please agree with the terms & conditions'));
       scrollToElement(CHECKOUT_AGREEMENTS_FORM);
       return;

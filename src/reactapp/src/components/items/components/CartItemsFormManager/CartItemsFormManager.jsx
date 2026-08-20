@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Form } from 'formik';
-import { node } from 'prop-types';
+import { arrayOf, node, shape } from 'prop-types';
 
 import {
   validate,
@@ -9,7 +9,6 @@ import {
   prepareCartItemsValidationSchema,
 } from './utility';
 import { __ } from '../../../../i18n';
-import { _objToArray } from '../../../../utils';
 import { CART_ITEMS_FORM } from '../../../../config';
 import useFormSection from '../../../../hook/useFormSection';
 import { formikDataShape } from '../../../../utils/propTypes';
@@ -21,15 +20,14 @@ import useCheckoutFormContext from '../../../../hook/useCheckoutFormContext';
 
 const formSubmit = () => {};
 
-function CartItemsFormManager({ children, formikData }) {
+function CartItemsFormManager({ children, formikData, cartItems }) {
   const [initialValues, setInitialValues] = useState({});
   const [validationSchema, setValidationSchema] = useState({});
   const { aggregatedData } = useCheckoutFormContext();
-  const { updateCartItem, cartItems } = useItemsCartContext();
+  const { updateCartItem } = useItemsCartContext();
   const { setMessage, setPageLoader, setErrorMessage, setSuccessMessage } =
     useItemsAppContext();
   const { cartItemsValue } = formikData;
-  const cartItemsArray = _objToArray(cartItems);
 
   const itemUpdateHandler = async () => {
     try {
@@ -56,12 +54,11 @@ function CartItemsFormManager({ children, formikData }) {
 
   useEffect(() => {
     if (aggregatedData) {
-      const itemsInitialData = _objToArray(aggregatedData?.cart?.items || {});
-      const cartItemFormData = prepareCartItemFormikData(itemsInitialData);
+      const cartItemFormData = prepareCartItemFormikData(cartItems);
       setInitialValues(cartItemFormData);
       setValidationSchema(prepareCartItemsValidationSchema(cartItemFormData));
     }
-  }, [aggregatedData]);
+  }, [aggregatedData, cartItems]);
 
   const handleKeyDown = useEnterActionInForm({
     formikData,
@@ -84,8 +81,8 @@ function CartItemsFormManager({ children, formikData }) {
     formikData,
     handleKeyDown,
     itemUpdateHandler,
-    cartItems: cartItemsArray,
-    cartItemsAvailable: !!cartItemsArray.length,
+    cartItems,
+    cartItemsAvailable: !!cartItems.length,
   };
 
   return (
@@ -96,6 +93,7 @@ function CartItemsFormManager({ children, formikData }) {
 }
 
 CartItemsFormManager.propTypes = {
+  cartItems: arrayOf(shape({})).isRequired,
   children: node.isRequired,
   formikData: formikDataShape.isRequired,
 };

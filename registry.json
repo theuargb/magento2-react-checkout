@@ -1,0 +1,4126 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "hyva-react-checkout",
+  "homepage": "https://github.com/friends-of-hyva/magento2-react-checkout",
+  "items": [
+    {
+      "name": "checkout-core",
+      "type": "registry:base",
+      "title": "Checkout core",
+      "description": "Magento checkout state, API clients, hooks, utilities, and extension runtime.",
+      "files": [
+        {
+          "path": "src/reactapp/src/api/aggregatedQuery/aggregatedQuery.js",
+          "type": "registry:file",
+          "target": "~/src/api/aggregatedQuery/aggregatedQuery.js"
+        },
+        {
+          "path": "src/reactapp/src/api/aggregatedQuery/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/aggregatedQuery/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/aggregatedQuery/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/aggregatedQuery/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/aggregatedQuery/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/aggregatedQuery/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/applyCouponCode/applyCouponCode.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/applyCouponCode/applyCouponCode.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/applyCouponCode/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/applyCouponCode/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/removeCouponCode/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/removeCouponCode/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/removeCouponCode/removeCouponCode.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/removeCouponCode/removeCouponCode.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/createEmptyCart/createEmptyCart.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/createEmptyCart/createEmptyCart.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/createEmptyCart/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/createEmptyCart/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/createEmptyCart/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/createEmptyCart/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/createEmptyCart/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/createEmptyCart/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/fetchGuestCart/fetchGuestCart.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/fetchGuestCart/fetchGuestCart.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/fetchGuestCart/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/fetchGuestCart/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/fetchGuestCart/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/fetchGuestCart/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/fetchGuestCart/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/fetchGuestCart/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/mergeCarts/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/mergeCarts/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/mergeCarts/mergeCarts.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/mergeCarts/mergeCarts.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/mergeCarts/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/mergeCarts/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/mergeCarts/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/mergeCarts/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/placeOrder/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/placeOrder/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/placeOrder/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/placeOrder/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/placeOrder/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/placeOrder/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/placeOrder/placeOrder.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/placeOrder/placeOrder.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetGuestPaymentMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetGuestPaymentMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetGuestPaymentMethod/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetGuestPaymentMethod/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetGuestPaymentMethod/restSetGuestPaymentMethod.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetGuestPaymentMethod/restSetGuestPaymentMethod.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetMyPaymentMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetMyPaymentMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetMyPaymentMethod/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetMyPaymentMethod/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetMyPaymentMethod/restSetMyPaymentMethod.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetMyPaymentMethod/restSetMyPaymentMethod.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setBillingAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setBillingAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setBillingAddress/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setBillingAddress/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setBillingAddress/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setBillingAddress/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setBillingAddress/setBillingAddress.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setBillingAddress/setBillingAddress.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddrOnShippingAddr/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddrOnShippingAddr/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddrOnShippingAddr/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddrOnShippingAddr/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddrOnShippingAddr/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddrOnShippingAddr/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddrOnShippingAddr/setCustomerAddrOnShippingAddr.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddrOnShippingAddr/setCustomerAddrOnShippingAddr.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddressOnBilling/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddressOnBilling/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddressOnBilling/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddressOnBilling/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddressOnBilling/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddressOnBilling/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddressOnBilling/setCustomerAddressOnBilling.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddressOnBilling/setCustomerAddressOnBilling.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setEmailOnGuestCart/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setEmailOnGuestCart/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setEmailOnGuestCart/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setEmailOnGuestCart/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setEmailOnGuestCart/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setEmailOnGuestCart/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setEmailOnGuestCart/setEmailOnGuestCart.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setEmailOnGuestCart/setEmailOnGuestCart.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setPaymentMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setPaymentMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setPaymentMethod/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setPaymentMethod/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setPaymentMethod/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setPaymentMethod/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setPaymentMethod/setPaymentMethod.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setPaymentMethod/setPaymentMethod.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingAddress/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingAddress/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingAddress/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingAddress/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingAddress/setShippingAddress.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingAddress/setShippingAddress.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingMethod/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingMethod/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingMethod/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingMethod/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingMethod/setShippingMethod.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingMethod/setShippingMethod.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/updateCartItems/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/updateCartItems/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/updateCartItems/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/updateCartItems/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/updateCartItems/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/updateCartItems/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/updateCartItems/updateCartItems.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/updateCartItems/updateCartItems.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartBillingAddrInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartBillingAddrInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartItemsInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartItemsInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartPaymentMethodsInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartPaymentMethodsInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartPriceInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartPriceInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartQueryInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartQueryInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartSelectedShippingMethodInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartSelectedShippingMethodInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartShippingAddrInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartShippingAddrInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartShippingMethods.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartShippingMethods.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryList/fetchCountryList.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryList/fetchCountryList.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryList/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryList/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryList/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryList/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryList/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryList/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryStateList/fetchCountryStateList.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryStateList/fetchCountryStateList.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryStateList/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryStateList/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryStateList/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryStateList/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryStateList/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryStateList/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/ajaxLogin/ajaxLogin.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/ajaxLogin/ajaxLogin.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/ajaxLogin/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/ajaxLogin/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/ajaxLogin/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/ajaxLogin/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerAddresses/fetchCustomerAddresses.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerAddresses/fetchCustomerAddresses.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerAddresses/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerAddresses/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerAddresses/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerAddresses/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerAddresses/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerAddresses/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerCart/fetchCustomerCart.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerCart/fetchCustomerCart.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerCart/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerCart/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerCart/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerCart/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerCart/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerCart/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerInfo/fetchCustomerInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerInfo/fetchCustomerInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerInfo/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerInfo/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerInfo/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerInfo/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerInfo/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerInfo/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/generateToken/generateToken.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/generateToken/generateToken.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/generateToken/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/generateToken/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/generateToken/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/generateToken/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/generateToken/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/generateToken/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/updateCustomerAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/updateCustomerAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/updateCustomerAddress/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/updateCustomerAddress/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/updateCustomerAddress/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/updateCustomerAddress/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/updateCustomerAddress/updateCustomerAddress.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/updateCustomerAddress/updateCustomerAddress.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/sendRequest.js",
+          "type": "registry:file",
+          "target": "~/src/api/sendRequest.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/configurations/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/configurations/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/configurations/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/configurations/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/getCheckoutAgreements/getCheckoutAgreements.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/getCheckoutAgreements/getCheckoutAgreements.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/getCheckoutAgreements/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/getCheckoutAgreements/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/getCheckoutAgreements/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/getCheckoutAgreements/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/getCheckoutAgreements/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/getCheckoutAgreements/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/AppContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/AppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/AppDataProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/context/App/AppDataProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/context/App/aggregated/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/aggregated/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/aggregated/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/aggregated/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/aggregated/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/aggregated/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/appDispatcher.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/appDispatcher.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/appReducer.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/appReducer.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/checkoutAgreements/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/checkoutAgreements/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/checkoutAgreements/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/checkoutAgreements/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/checkoutAgreements/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/checkoutAgreements/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/countries/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/countries/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/countries/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/countries/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/countries/type.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/countries/type.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/customer/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/customer/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/customer/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/customer/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/customer/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/customer/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/initialState.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/initialState.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/page/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/page/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/page/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/page/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/page/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/page/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/CartContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/CartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/CartDataProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/CartDataProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/aggregated/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/aggregated/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/aggregated/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/aggregated/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/aggregated/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/aggregated/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/billingAddress/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/billingAddress/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/billingAddress/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/billingAddress/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/billingAddress/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/billingAddress/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cart/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cart/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cart/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cart/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cart/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cart/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cartDispatcher.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cartDispatcher.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cartItems/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cartItems/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cartReducer.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cartReducer.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/couponCode/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/couponCode/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/email/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/email/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/email/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/email/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/email/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/email/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/initialState.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/initialState.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/order/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/order/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/order/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/order/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/order/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/order/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/paymentMethod/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/paymentMethod/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/shippingAddress/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/shippingAddress/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/shippingAddress/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/shippingAddress/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/shippingAddress/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/shippingAddress/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/shippingMethod/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/shippingMethod/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/CheckoutFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/Form/CheckoutFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/CheckoutFormProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/context/Form/CheckoutFormProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/PaymentMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/Form/PaymentMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/ShippingMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/Form/ShippingMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/index.js",
+          "type": "registry:file",
+          "target": "~/src/context/Form/index.js"
+        },
+        {
+          "path": "src/reactapp/src/context/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/context/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/index.js",
+          "type": "registry:file",
+          "target": "~/src/hook/index.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useCheckoutFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useCheckoutFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useEnterActionInForm.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useEnterActionInForm.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useFormEditMode.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useFormEditMode.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useFormSection.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useFormSection.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useFormValidateThenSubmit.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useFormValidateThenSubmit.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useFormikMemorizer.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useFormikMemorizer.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/usePerformPlaceOrderByREST.js",
+          "type": "registry:file",
+          "target": "~/src/hook/usePerformPlaceOrderByREST.js"
+        },
+        {
+          "path": "src/reactapp/src/i18n/__.js",
+          "type": "registry:file",
+          "target": "~/src/i18n/__.js"
+        },
+        {
+          "path": "src/reactapp/src/i18n/index.js",
+          "type": "registry:file",
+          "target": "~/src/i18n/index.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/address.js",
+          "type": "registry:file",
+          "target": "~/src/utils/address.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/customer.js",
+          "type": "registry:file",
+          "target": "~/src/utils/customer.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/env.js",
+          "type": "registry:file",
+          "target": "~/src/utils/env.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/form.js",
+          "type": "registry:file",
+          "target": "~/src/utils/form.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/index.js",
+          "type": "registry:file",
+          "target": "~/src/utils/index.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/localStorage.js",
+          "type": "registry:file",
+          "target": "~/src/utils/localStorage.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/localStorageConfig.js",
+          "type": "registry:file",
+          "target": "~/src/utils/localStorageConfig.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/payment.js",
+          "type": "registry:file",
+          "target": "~/src/utils/payment.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/price.js",
+          "type": "registry:file",
+          "target": "~/src/utils/price.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/propTypes.js",
+          "type": "registry:file",
+          "target": "~/src/utils/propTypes.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/rootElement.js",
+          "type": "registry:file",
+          "target": "~/src/utils/rootElement.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/shipping.js",
+          "type": "registry:file",
+          "target": "~/src/utils/shipping.js"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/README.md",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/README.md"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/checkout-extension.schema.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/checkout-extension.schema.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/index.js",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/index.js"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/agreements/AgreementsBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/agreements/AgreementsBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/agreements/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/agreements/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/billing-address/BillingAddressBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/billing-address/BillingAddressBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/billing-address/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/billing-address/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/cart-items/CartItemsBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/cart-items/CartItemsBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/cart-items/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/cart-items/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/coupon/CouponBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/coupon/CouponBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/coupon/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/coupon/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/login/LoginBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/login/LoginBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/login/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/login/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/payment-method/PaymentMethodBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/payment-method/PaymentMethodBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/payment-method/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/payment-method/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/place-order/PlaceOrderBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/place-order/PlaceOrderBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/place-order/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/place-order/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/shipping-address/ShippingAddressBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/shipping-address/ShippingAddressBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/shipping-address/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/shipping-address/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/shipping-method/ShippingMethodBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/shipping-method/ShippingMethodBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/shipping-method/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/shipping-method/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/totals/TotalsBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/totals/TotalsBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/totals/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/totals/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/runtime/CheckoutAddressRuntime.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/runtime/CheckoutAddressRuntime.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/runtime/CheckoutComposition.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/runtime/CheckoutComposition.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/runtime/CheckoutRuntime.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/runtime/CheckoutRuntime.jsx"
+        },
+        {
+          "path": "src/reactapp/src/config.js",
+          "type": "registry:file",
+          "target": "~/src/config.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-ui-button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Checkout UI primitive: Button.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/common/Button/Button.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Button/Button.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Button/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Button/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-ui-card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Checkout UI primitive: Card.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/common/Card/Card.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Card/Card.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Card/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Card/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-ui-form",
+      "type": "registry:ui",
+      "title": "Form",
+      "description": "Checkout UI primitive: Form.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/common/Form/Checkbox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/Checkbox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Form/FormStep.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/FormStep.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Form/RadioInput.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/RadioInput.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Form/SelectInput.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/SelectInput.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Form/TextInput.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/TextInput.jsx"
+        }
+      ]
+    },
+    {
+      "name": "checkout-ui-header",
+      "type": "registry:ui",
+      "title": "Header",
+      "description": "Checkout UI primitive: Header.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/common/Header/Header.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Header/Header.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Header/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Header/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-ui-loader",
+      "type": "registry:ui",
+      "title": "Loader",
+      "description": "Checkout UI primitive: Loader.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/common/Loader/Loader.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Loader/Loader.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Loader/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Loader/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-ui-message",
+      "type": "registry:ui",
+      "title": "Message",
+      "description": "Checkout UI primitive: Message.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/common/Message/Message.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Message/Message.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Message/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Message/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-ui-togglebox",
+      "type": "registry:ui",
+      "title": "ToggleBox",
+      "description": "Checkout UI primitive: ToggleBox.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/common/ToggleBox/ToggleBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/ToggleBox/ToggleBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/ToggleBox/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/ToggleBox/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-checkoutform",
+      "type": "registry:block",
+      "title": "CheckoutForm",
+      "description": "Checkout block: CheckoutForm.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/CheckoutForm/hooks/useCheckoutFormAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/CheckoutForm/hooks/useCheckoutFormAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/CheckoutForm/hooks/useCheckoutFormCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/CheckoutForm/hooks/useCheckoutFormCartContext.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-address",
+      "type": "registry:block",
+      "title": "address",
+      "description": "Checkout block: address.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/address/components/AddressCard.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressCard.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/AddressOptions.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressOptions.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/AddressWrapper/AddressWrapper.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressWrapper/AddressWrapper.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/AddressWrapper/AddressWrapperMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressWrapper/AddressWrapperMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/AddressWrapper/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressWrapper/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/CreateNewAddressLink.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/CreateNewAddressLink.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/SaveButton.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/SaveButton.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/SaveInBookCheckbox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/SaveInBookCheckbox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/context/AddressWrapperContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/context/AddressWrapperContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useAddressOtherOptions.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useAddressOtherOptions.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useAddressWrapper.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useAddressWrapper.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useCountryState.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useCountryState.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useRegionData.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useRegionData.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useRegionValidation.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useRegionValidation.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/utility/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-billingaddress",
+      "type": "registry:block",
+      "title": "billingAddress",
+      "description": "Checkout block: billingAddress.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/billingAddress/BillingAddress.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/BillingAddress.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/BillingAddressMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/BillingAddressMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressFormikProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressFormikProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressOthers.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressOthers.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressSelected.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressSelected.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressView.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressView.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/billingAddressForm/CancelButton.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/billingAddressForm/CancelButton.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/context/BillingAddressFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/context/BillingAddressFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/useBillingAddressAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/useBillingAddressAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/useBillingAddressCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/useBillingAddressCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/useBillingAddressFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/useBillingAddressFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/usePlaceOrderBillingSaveAction.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/usePlaceOrderBillingSaveAction.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/useSaveAddressAction.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/useSaveAddressAction.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/utility/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-checkoutagreements",
+      "type": "registry:block",
+      "title": "checkoutAgreements",
+      "description": "Checkout block: checkoutAgreements.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/CheckoutAgreements.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/CheckoutAgreements.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/CheckoutAgreementsMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/CheckoutAgreementsMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/components/CheckoutAgreementModal.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/components/CheckoutAgreementModal.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/components/CheckoutAgreementModalWrapper.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/components/CheckoutAgreementModalWrapper.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/components/CheckoutAgreementsForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/components/CheckoutAgreementsForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/components/CheckoutAgreementsFormikProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/components/CheckoutAgreementsFormikProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/context/CheckoutAgreementsFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/context/CheckoutAgreementsFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/context/CheckoutAgreementsModalContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/context/CheckoutAgreementsModalContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/hooks/useAgreementAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/hooks/useAgreementAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/hooks/useAgreementFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/hooks/useAgreementFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/hooks/useAgreementModalContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/hooks/useAgreementModalContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/utility/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-couponcode",
+      "type": "registry:block",
+      "title": "couponCode",
+      "description": "Checkout block: couponCode.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/couponCode/CouponCode.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/CouponCode.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/CouponCodeMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/CouponCodeMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/components/CouponCodeForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/components/CouponCodeForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/components/CouponCodeFormikManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/components/CouponCodeFormikManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/context/CouponCodeFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/context/CouponCodeFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/context/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/context/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/hooks/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/hooks/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/hooks/useCouponCodeAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/hooks/useCouponCodeAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/hooks/useCouponCodeCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/hooks/useCouponCodeCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/hooks/useCouponCodeFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/hooks/useCouponCodeFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-items",
+      "type": "registry:block",
+      "title": "items",
+      "description": "Checkout block: items.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/items/CartItemsForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/CartItemsForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/CartItemsMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/CartItemsMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItem.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItem.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItemList.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItemList.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItemsFormManager/CartItemsFormManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItemsFormManager/CartItemsFormManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItemsFormManager/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItemsFormManager/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItemsFormManager/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItemsFormManager/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/NoItemsInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/NoItemsInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/context/CartItemsFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/context/CartItemsFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/hooks/useItemsAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/hooks/useItemsAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/hooks/useItemsCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/hooks/useItemsCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/hooks/useItemsFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/hooks/useItemsFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-login",
+      "type": "registry:block",
+      "title": "login",
+      "description": "Checkout block: login.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/login/Login.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/Login.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/LoginMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/LoginMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/components/LoginForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/components/LoginForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/components/LoginFormManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/components/LoginFormManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/components/LoginInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/components/LoginInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/components/UserInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/components/UserInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/context/LoginFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/context/LoginFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/useLoginAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/useLoginAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/useLoginCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/useLoginCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/useLoginFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/useLoginFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/usePlaceOrderEmailSave.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/usePlaceOrderEmailSave.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-paymentmethod",
+      "type": "registry:block",
+      "title": "paymentMethod",
+      "description": "Checkout block: paymentMethod.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/paymentMethod/PaymentMethod.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/PaymentMethod.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/PaymentMethodMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/PaymentMethodMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/components/NoPaymentMethodInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/components/NoPaymentMethodInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/components/PaymentMethodFormManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/components/PaymentMethodFormManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/components/PaymentMethodList.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/components/PaymentMethodList.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/context/PaymentMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/context/PaymentMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/context/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/context/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/hooks/usePaymentMethodAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/hooks/usePaymentMethodAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/hooks/usePaymentMethodCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/hooks/usePaymentMethodCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/hooks/usePaymentMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/hooks/usePaymentMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-placeorder",
+      "type": "registry:block",
+      "title": "placeOrder",
+      "description": "Checkout block: placeOrder.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/placeOrder/components/PlaceOrder.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/components/PlaceOrder.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/useAddressSave.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/useAddressSave.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/useEmailInfoSave.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/useEmailInfoSave.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/usePlaceOrder.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/usePlaceOrder.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/usePlaceOrderAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/usePlaceOrderAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/usePlaceOrderCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/usePlaceOrderCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/utility/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-shippingaddress",
+      "type": "registry:block",
+      "title": "shippingAddress",
+      "description": "Checkout block: shippingAddress.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/shippingAddress/ShippingAddress.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/ShippingAddress.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/ShippingAddressMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/ShippingAddressMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/BillingSameAsShippingCheckbox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/BillingSameAsShippingCheckbox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressFormikProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressFormikProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressOthers.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressOthers.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressSelected.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressSelected.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressView.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressView.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/shippingAddressForm/CancelButton.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/shippingAddressForm/CancelButton.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/context/ShippingAddressFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/context/ShippingAddressFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useFillDefaultAddresses.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useFillDefaultAddresses.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/usePlaceOrderShippingSaveAction.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/usePlaceOrderShippingSaveAction.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useSaveAddressAction.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useSaveAddressAction.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useShippingAddressAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useShippingAddressAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useShippingAddressCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useShippingAddressCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useShippingAddressFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useShippingAddressFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/utility/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-shippingmethod",
+      "type": "registry:block",
+      "title": "shippingMethod",
+      "description": "Checkout block: shippingMethod.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/shippingMethod/ShippingMethodMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/ShippingMethodMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/ShippingMethodsForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/ShippingMethodsForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/components/NoShippingMethodInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/components/NoShippingMethodInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/components/ShippingMethodFormManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/components/ShippingMethodFormManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/components/ShippingMethodList.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/components/ShippingMethodList.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/context/ShippingMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/context/ShippingMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/hooks/useShippingMethodAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/hooks/useShippingMethodAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/hooks/useShippingMethodCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/hooks/useShippingMethodCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/hooks/useShippingMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/hooks/useShippingMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-totals",
+      "type": "registry:block",
+      "title": "totals",
+      "description": "Checkout block: totals.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/totals/Totals.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/totals/Totals.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/totals/hooks/useTotalsCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/totals/hooks/useTotalsCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/totals/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/totals/index.js"
+        }
+      ]
+    },
+    {
+      "name": "checkout-block-ui",
+      "type": "registry:block",
+      "title": "ui",
+      "description": "Checkout block: ui.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/components/ui/alert.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/alert.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/button.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/button.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/card.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/card.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/checkbox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/checkbox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/collapsible.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/collapsible.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/dialog.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/dialog.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/input.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/input.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/label.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/label.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/radio-group.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/radio-group.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/select.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/select.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/skeleton.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/skeleton.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/spinner.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/spinner.jsx"
+        }
+      ]
+    },
+    {
+      "name": "checkout-default",
+      "type": "registry:block",
+      "title": "Default checkout",
+      "description": "The complete ready-to-use React checkout source tree.",
+      "registryDependencies": [
+        "friends-of-hyva/magento2-react-checkout/checkout-core",
+        "friends-of-hyva/magento2-react-checkout/checkout-ui-button",
+        "friends-of-hyva/magento2-react-checkout/checkout-ui-card",
+        "friends-of-hyva/magento2-react-checkout/checkout-ui-form",
+        "friends-of-hyva/magento2-react-checkout/checkout-ui-header",
+        "friends-of-hyva/magento2-react-checkout/checkout-ui-loader",
+        "friends-of-hyva/magento2-react-checkout/checkout-ui-message",
+        "friends-of-hyva/magento2-react-checkout/checkout-ui-togglebox",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-checkoutform",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-address",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-billingaddress",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-checkoutagreements",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-couponcode",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-items",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-login",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-paymentmethod",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-placeorder",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-shippingaddress",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-shippingmethod",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-totals",
+        "friends-of-hyva/magento2-react-checkout/checkout-block-ui"
+      ],
+      "files": [
+        {
+          "path": "src/reactapp/src/api/aggregatedQuery/aggregatedQuery.js",
+          "type": "registry:file",
+          "target": "~/src/api/aggregatedQuery/aggregatedQuery.js"
+        },
+        {
+          "path": "src/reactapp/src/api/aggregatedQuery/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/aggregatedQuery/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/aggregatedQuery/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/aggregatedQuery/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/aggregatedQuery/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/aggregatedQuery/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/applyCouponCode/applyCouponCode.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/applyCouponCode/applyCouponCode.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/applyCouponCode/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/applyCouponCode/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/removeCouponCode/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/removeCouponCode/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/coupon/removeCouponCode/removeCouponCode.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/coupon/removeCouponCode/removeCouponCode.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/createEmptyCart/createEmptyCart.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/createEmptyCart/createEmptyCart.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/createEmptyCart/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/createEmptyCart/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/createEmptyCart/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/createEmptyCart/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/createEmptyCart/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/createEmptyCart/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/fetchGuestCart/fetchGuestCart.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/fetchGuestCart/fetchGuestCart.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/fetchGuestCart/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/fetchGuestCart/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/fetchGuestCart/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/fetchGuestCart/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/fetchGuestCart/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/fetchGuestCart/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/mergeCarts/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/mergeCarts/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/mergeCarts/mergeCarts.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/mergeCarts/mergeCarts.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/mergeCarts/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/mergeCarts/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/mergeCarts/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/mergeCarts/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/placeOrder/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/placeOrder/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/placeOrder/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/placeOrder/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/placeOrder/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/placeOrder/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/placeOrder/placeOrder.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/placeOrder/placeOrder.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetGuestPaymentMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetGuestPaymentMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetGuestPaymentMethod/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetGuestPaymentMethod/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetGuestPaymentMethod/restSetGuestPaymentMethod.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetGuestPaymentMethod/restSetGuestPaymentMethod.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetMyPaymentMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetMyPaymentMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetMyPaymentMethod/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetMyPaymentMethod/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/restSetMyPaymentMethod/restSetMyPaymentMethod.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/restSetMyPaymentMethod/restSetMyPaymentMethod.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setBillingAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setBillingAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setBillingAddress/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setBillingAddress/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setBillingAddress/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setBillingAddress/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setBillingAddress/setBillingAddress.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setBillingAddress/setBillingAddress.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddrOnShippingAddr/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddrOnShippingAddr/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddrOnShippingAddr/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddrOnShippingAddr/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddrOnShippingAddr/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddrOnShippingAddr/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddrOnShippingAddr/setCustomerAddrOnShippingAddr.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddrOnShippingAddr/setCustomerAddrOnShippingAddr.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddressOnBilling/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddressOnBilling/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddressOnBilling/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddressOnBilling/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddressOnBilling/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddressOnBilling/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setCustomerAddressOnBilling/setCustomerAddressOnBilling.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setCustomerAddressOnBilling/setCustomerAddressOnBilling.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setEmailOnGuestCart/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setEmailOnGuestCart/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setEmailOnGuestCart/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setEmailOnGuestCart/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setEmailOnGuestCart/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setEmailOnGuestCart/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setEmailOnGuestCart/setEmailOnGuestCart.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setEmailOnGuestCart/setEmailOnGuestCart.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setPaymentMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setPaymentMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setPaymentMethod/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setPaymentMethod/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setPaymentMethod/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setPaymentMethod/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setPaymentMethod/setPaymentMethod.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setPaymentMethod/setPaymentMethod.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingAddress/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingAddress/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingAddress/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingAddress/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingAddress/setShippingAddress.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingAddress/setShippingAddress.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingMethod/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingMethod/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingMethod/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingMethod/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/setShippingMethod/setShippingMethod.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/setShippingMethod/setShippingMethod.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/updateCartItems/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/updateCartItems/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/updateCartItems/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/updateCartItems/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/updateCartItems/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/updateCartItems/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/updateCartItems/updateCartItems.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/updateCartItems/updateCartItems.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartBillingAddrInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartBillingAddrInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartItemsInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartItemsInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartPaymentMethodsInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartPaymentMethodsInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartPriceInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartPriceInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartQueryInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartQueryInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartSelectedShippingMethodInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartSelectedShippingMethodInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartShippingAddrInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartShippingAddrInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/cart/utility/query/cartShippingMethods.js",
+          "type": "registry:file",
+          "target": "~/src/api/cart/utility/query/cartShippingMethods.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryList/fetchCountryList.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryList/fetchCountryList.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryList/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryList/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryList/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryList/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryList/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryList/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryStateList/fetchCountryStateList.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryStateList/fetchCountryStateList.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryStateList/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryStateList/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryStateList/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryStateList/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/countries/fetchCountryStateList/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/countries/fetchCountryStateList/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/ajaxLogin/ajaxLogin.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/ajaxLogin/ajaxLogin.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/ajaxLogin/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/ajaxLogin/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/ajaxLogin/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/ajaxLogin/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerAddresses/fetchCustomerAddresses.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerAddresses/fetchCustomerAddresses.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerAddresses/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerAddresses/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerAddresses/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerAddresses/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerAddresses/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerAddresses/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerCart/fetchCustomerCart.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerCart/fetchCustomerCart.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerCart/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerCart/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerCart/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerCart/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerCart/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerCart/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerInfo/fetchCustomerInfo.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerInfo/fetchCustomerInfo.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerInfo/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerInfo/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerInfo/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerInfo/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/fetchCustomerInfo/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/fetchCustomerInfo/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/generateToken/generateToken.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/generateToken/generateToken.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/generateToken/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/generateToken/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/generateToken/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/generateToken/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/generateToken/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/generateToken/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/updateCustomerAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/updateCustomerAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/updateCustomerAddress/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/updateCustomerAddress/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/updateCustomerAddress/mutation.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/updateCustomerAddress/mutation.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/updateCustomerAddress/updateCustomerAddress.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/updateCustomerAddress/updateCustomerAddress.js"
+        },
+        {
+          "path": "src/reactapp/src/api/customer/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/customer/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/sendRequest.js",
+          "type": "registry:file",
+          "target": "~/src/api/sendRequest.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/configurations/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/configurations/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/configurations/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/configurations/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/getCheckoutAgreements/getCheckoutAgreements.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/getCheckoutAgreements/getCheckoutAgreements.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/getCheckoutAgreements/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/getCheckoutAgreements/index.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/getCheckoutAgreements/modifier.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/getCheckoutAgreements/modifier.js"
+        },
+        {
+          "path": "src/reactapp/src/api/storeConfig/getCheckoutAgreements/query.js",
+          "type": "registry:file",
+          "target": "~/src/api/storeConfig/getCheckoutAgreements/query.js"
+        },
+        {
+          "path": "src/reactapp/src/api/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/api/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/README.md",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/README.md"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/checkout-extension.schema.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/checkout-extension.schema.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/index.js",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/index.js"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/agreements/AgreementsBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/agreements/AgreementsBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/agreements/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/agreements/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/billing-address/BillingAddressBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/billing-address/BillingAddressBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/billing-address/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/billing-address/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/cart-items/CartItemsBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/cart-items/CartItemsBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/cart-items/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/cart-items/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/coupon/CouponBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/coupon/CouponBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/coupon/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/coupon/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/login/LoginBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/login/LoginBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/login/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/login/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/payment-method/PaymentMethodBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/payment-method/PaymentMethodBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/payment-method/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/payment-method/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/place-order/PlaceOrderBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/place-order/PlaceOrderBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/place-order/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/place-order/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/shipping-address/ShippingAddressBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/shipping-address/ShippingAddressBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/shipping-address/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/shipping-address/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/shipping-method/ShippingMethodBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/shipping-method/ShippingMethodBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/shipping-method/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/shipping-method/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/totals/TotalsBlock.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/totals/TotalsBlock.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/extensions/official/totals/checkout-extension.json",
+          "type": "registry:file",
+          "target": "~/src/checkout/extensions/official/totals/checkout-extension.json"
+        },
+        {
+          "path": "src/reactapp/src/checkout/runtime/CheckoutAddressRuntime.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/runtime/CheckoutAddressRuntime.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/runtime/CheckoutComposition.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/runtime/CheckoutComposition.jsx"
+        },
+        {
+          "path": "src/reactapp/src/checkout/runtime/CheckoutRuntime.jsx",
+          "type": "registry:file",
+          "target": "~/src/checkout/runtime/CheckoutRuntime.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/CheckoutForm/hooks/useCheckoutFormAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/CheckoutForm/hooks/useCheckoutFormAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/CheckoutForm/hooks/useCheckoutFormCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/CheckoutForm/hooks/useCheckoutFormCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/AddressCard.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressCard.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/AddressOptions.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressOptions.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/AddressWrapper/AddressWrapper.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressWrapper/AddressWrapper.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/AddressWrapper/AddressWrapperMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressWrapper/AddressWrapperMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/AddressWrapper/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/AddressWrapper/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/CreateNewAddressLink.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/CreateNewAddressLink.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/SaveButton.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/SaveButton.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/components/SaveInBookCheckbox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/address/components/SaveInBookCheckbox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/address/context/AddressWrapperContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/context/AddressWrapperContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useAddressOtherOptions.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useAddressOtherOptions.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useAddressWrapper.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useAddressWrapper.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useCountryState.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useCountryState.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useRegionData.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useRegionData.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/hooks/useRegionValidation.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/hooks/useRegionValidation.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/address/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/address/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/BillingAddress.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/BillingAddress.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/BillingAddressMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/BillingAddressMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressFormikProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressFormikProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressOthers.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressOthers.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressSelected.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressSelected.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/BillingAddressView.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/BillingAddressView.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/components/billingAddressForm/CancelButton.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/components/billingAddressForm/CancelButton.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/context/BillingAddressFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/context/BillingAddressFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/useBillingAddressAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/useBillingAddressAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/useBillingAddressCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/useBillingAddressCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/useBillingAddressFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/useBillingAddressFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/usePlaceOrderBillingSaveAction.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/usePlaceOrderBillingSaveAction.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/hooks/useSaveAddressAction.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/hooks/useSaveAddressAction.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/billingAddress/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/billingAddress/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/CheckoutAgreements.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/CheckoutAgreements.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/CheckoutAgreementsMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/CheckoutAgreementsMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/components/CheckoutAgreementModal.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/components/CheckoutAgreementModal.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/components/CheckoutAgreementModalWrapper.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/components/CheckoutAgreementModalWrapper.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/components/CheckoutAgreementsForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/components/CheckoutAgreementsForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/components/CheckoutAgreementsFormikProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/components/CheckoutAgreementsFormikProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/context/CheckoutAgreementsFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/context/CheckoutAgreementsFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/context/CheckoutAgreementsModalContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/context/CheckoutAgreementsModalContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/hooks/useAgreementAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/hooks/useAgreementAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/hooks/useAgreementFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/hooks/useAgreementFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/hooks/useAgreementModalContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/hooks/useAgreementModalContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/checkoutAgreements/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/checkoutAgreements/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Button/Button.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Button/Button.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Button/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Button/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Card/Card.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Card/Card.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Card/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Card/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Form/Checkbox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/Checkbox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Form/FormStep.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/FormStep.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Form/RadioInput.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/RadioInput.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Form/SelectInput.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/SelectInput.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Form/TextInput.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Form/TextInput.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Header/Header.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Header/Header.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Header/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Header/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Loader/Loader.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Loader/Loader.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Loader/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Loader/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Message/Message.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/Message/Message.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/Message/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/Message/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/common/ToggleBox/ToggleBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/common/ToggleBox/ToggleBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/common/ToggleBox/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/common/ToggleBox/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/CouponCode.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/CouponCode.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/CouponCodeMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/CouponCodeMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/components/CouponCodeForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/components/CouponCodeForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/components/CouponCodeFormikManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/components/CouponCodeFormikManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/context/CouponCodeFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/context/CouponCodeFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/context/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/context/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/hooks/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/hooks/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/hooks/useCouponCodeAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/hooks/useCouponCodeAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/hooks/useCouponCodeCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/hooks/useCouponCodeCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/hooks/useCouponCodeFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/hooks/useCouponCodeFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/couponCode/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/couponCode/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/CartItemsForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/CartItemsForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/CartItemsMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/CartItemsMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItem.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItem.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItemList.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItemList.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItemsFormManager/CartItemsFormManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItemsFormManager/CartItemsFormManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItemsFormManager/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItemsFormManager/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/CartItemsFormManager/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/CartItemsFormManager/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/components/NoItemsInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/items/components/NoItemsInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/items/context/CartItemsFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/context/CartItemsFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/hooks/useItemsAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/hooks/useItemsAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/hooks/useItemsCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/hooks/useItemsCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/hooks/useItemsFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/hooks/useItemsFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/items/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/items/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/Login.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/Login.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/LoginMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/LoginMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/components/LoginForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/components/LoginForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/components/LoginFormManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/components/LoginFormManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/components/LoginInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/components/LoginInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/components/UserInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/login/components/UserInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/login/context/LoginFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/context/LoginFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/useLoginAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/useLoginAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/useLoginCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/useLoginCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/useLoginFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/useLoginFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/hooks/usePlaceOrderEmailSave.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/hooks/usePlaceOrderEmailSave.js"
+        },
+        {
+          "path": "src/reactapp/src/components/login/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/login/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/PaymentMethod.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/PaymentMethod.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/PaymentMethodMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/PaymentMethodMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/components/NoPaymentMethodInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/components/NoPaymentMethodInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/components/PaymentMethodFormManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/components/PaymentMethodFormManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/components/PaymentMethodList.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/components/PaymentMethodList.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/context/PaymentMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/context/PaymentMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/context/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/context/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/hooks/usePaymentMethodAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/hooks/usePaymentMethodAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/hooks/usePaymentMethodCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/hooks/usePaymentMethodCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/hooks/usePaymentMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/hooks/usePaymentMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/paymentMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/paymentMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/components/PlaceOrder.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/components/PlaceOrder.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/useAddressSave.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/useAddressSave.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/useEmailInfoSave.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/useEmailInfoSave.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/usePlaceOrder.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/usePlaceOrder.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/usePlaceOrderAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/usePlaceOrderAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/hooks/usePlaceOrderCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/hooks/usePlaceOrderCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/placeOrder/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/placeOrder/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/ShippingAddress.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/ShippingAddress.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/ShippingAddressMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/ShippingAddressMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/BillingSameAsShippingCheckbox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/BillingSameAsShippingCheckbox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressFormikProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressFormikProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressOthers.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressOthers.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressSelected.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressSelected.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/ShippingAddressView.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/ShippingAddressView.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/components/shippingAddressForm/CancelButton.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/components/shippingAddressForm/CancelButton.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/context/ShippingAddressFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/context/ShippingAddressFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useFillDefaultAddresses.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useFillDefaultAddresses.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/usePlaceOrderShippingSaveAction.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/usePlaceOrderShippingSaveAction.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useSaveAddressAction.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useSaveAddressAction.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useShippingAddressAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useShippingAddressAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useShippingAddressCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useShippingAddressCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/hooks/useShippingAddressFormikContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/hooks/useShippingAddressFormikContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingAddress/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingAddress/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/ShippingMethodMemorized.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/ShippingMethodMemorized.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/ShippingMethodsForm.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/ShippingMethodsForm.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/components/NoShippingMethodInfoBox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/components/NoShippingMethodInfoBox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/components/ShippingMethodFormManager.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/components/ShippingMethodFormManager.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/components/ShippingMethodList.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/components/ShippingMethodList.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/context/ShippingMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/context/ShippingMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/hooks/useShippingMethodAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/hooks/useShippingMethodAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/hooks/useShippingMethodCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/hooks/useShippingMethodCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/hooks/useShippingMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/hooks/useShippingMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/shippingMethod/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/shippingMethod/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/totals/Totals.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/totals/Totals.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/totals/hooks/useTotalsCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/components/totals/hooks/useTotalsCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/components/totals/index.js",
+          "type": "registry:file",
+          "target": "~/src/components/totals/index.js"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/alert.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/alert.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/button.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/button.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/card.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/card.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/checkbox.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/checkbox.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/collapsible.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/collapsible.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/dialog.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/dialog.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/input.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/input.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/label.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/label.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/radio-group.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/radio-group.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/select.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/select.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/skeleton.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/skeleton.jsx"
+        },
+        {
+          "path": "src/reactapp/src/components/ui/spinner.jsx",
+          "type": "registry:file",
+          "target": "~/src/components/ui/spinner.jsx"
+        },
+        {
+          "path": "src/reactapp/src/config.js",
+          "type": "registry:file",
+          "target": "~/src/config.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/AppContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/AppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/AppDataProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/context/App/AppDataProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/context/App/aggregated/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/aggregated/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/aggregated/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/aggregated/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/aggregated/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/aggregated/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/appDispatcher.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/appDispatcher.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/appReducer.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/appReducer.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/checkoutAgreements/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/checkoutAgreements/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/checkoutAgreements/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/checkoutAgreements/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/checkoutAgreements/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/checkoutAgreements/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/countries/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/countries/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/countries/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/countries/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/countries/type.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/countries/type.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/customer/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/customer/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/customer/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/customer/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/customer/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/customer/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/initialState.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/initialState.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/page/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/page/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/page/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/page/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/App/page/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/App/page/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/CartContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/CartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/CartDataProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/CartDataProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/aggregated/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/aggregated/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/aggregated/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/aggregated/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/aggregated/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/aggregated/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/billingAddress/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/billingAddress/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/billingAddress/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/billingAddress/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/billingAddress/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/billingAddress/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cart/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cart/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cart/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cart/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cart/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cart/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cartDispatcher.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cartDispatcher.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cartItems/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cartItems/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/cartReducer.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/cartReducer.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/couponCode/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/couponCode/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/email/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/email/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/email/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/email/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/email/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/email/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/initialState.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/initialState.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/order/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/order/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/order/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/order/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/order/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/order/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/paymentMethod/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/paymentMethod/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/shippingAddress/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/shippingAddress/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/shippingAddress/reducers.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/shippingAddress/reducers.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/shippingAddress/types.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/shippingAddress/types.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Cart/shippingMethod/actions.js",
+          "type": "registry:file",
+          "target": "~/src/context/Cart/shippingMethod/actions.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/CheckoutFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/Form/CheckoutFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/CheckoutFormProvider.jsx",
+          "type": "registry:file",
+          "target": "~/src/context/Form/CheckoutFormProvider.jsx"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/PaymentMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/Form/PaymentMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/ShippingMethodFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/context/Form/ShippingMethodFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/context/Form/index.js",
+          "type": "registry:file",
+          "target": "~/src/context/Form/index.js"
+        },
+        {
+          "path": "src/reactapp/src/context/utility/index.js",
+          "type": "registry:file",
+          "target": "~/src/context/utility/index.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/index.js",
+          "type": "registry:file",
+          "target": "~/src/hook/index.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useAppContext.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useAppContext.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useCartContext.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useCartContext.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useCheckoutFormContext.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useCheckoutFormContext.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useEnterActionInForm.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useEnterActionInForm.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useFormEditMode.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useFormEditMode.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useFormSection.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useFormSection.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useFormValidateThenSubmit.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useFormValidateThenSubmit.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/useFormikMemorizer.js",
+          "type": "registry:file",
+          "target": "~/src/hook/useFormikMemorizer.js"
+        },
+        {
+          "path": "src/reactapp/src/hook/usePerformPlaceOrderByREST.js",
+          "type": "registry:file",
+          "target": "~/src/hook/usePerformPlaceOrderByREST.js"
+        },
+        {
+          "path": "src/reactapp/src/i18n/__.js",
+          "type": "registry:file",
+          "target": "~/src/i18n/__.js"
+        },
+        {
+          "path": "src/reactapp/src/i18n/index.js",
+          "type": "registry:file",
+          "target": "~/src/i18n/index.js"
+        },
+        {
+          "path": "src/reactapp/src/index.css",
+          "type": "registry:file",
+          "target": "~/src/index.css"
+        },
+        {
+          "path": "src/reactapp/src/index.jsx",
+          "type": "registry:file",
+          "target": "~/src/index.jsx"
+        },
+        {
+          "path": "src/reactapp/src/lib/utils.js",
+          "type": "registry:file",
+          "target": "~/src/lib/utils.js"
+        },
+        {
+          "path": "src/reactapp/src/tailwindcss/components/button.css",
+          "type": "registry:file",
+          "target": "~/src/tailwindcss/components/button.css"
+        },
+        {
+          "path": "src/reactapp/src/tailwindcss/components/forms.css",
+          "type": "registry:file",
+          "target": "~/src/tailwindcss/components/forms.css"
+        },
+        {
+          "path": "src/reactapp/src/tailwindcss/components/messages.css",
+          "type": "registry:file",
+          "target": "~/src/tailwindcss/components/messages.css"
+        },
+        {
+          "path": "src/reactapp/src/tailwindcss/components/modal.css",
+          "type": "registry:file",
+          "target": "~/src/tailwindcss/components/modal.css"
+        },
+        {
+          "path": "src/reactapp/src/tailwindcss/components/theming.css",
+          "type": "registry:file",
+          "target": "~/src/tailwindcss/components/theming.css"
+        },
+        {
+          "path": "src/reactapp/src/utils/address.js",
+          "type": "registry:file",
+          "target": "~/src/utils/address.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/customer.js",
+          "type": "registry:file",
+          "target": "~/src/utils/customer.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/env.js",
+          "type": "registry:file",
+          "target": "~/src/utils/env.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/form.js",
+          "type": "registry:file",
+          "target": "~/src/utils/form.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/index.js",
+          "type": "registry:file",
+          "target": "~/src/utils/index.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/localStorage.js",
+          "type": "registry:file",
+          "target": "~/src/utils/localStorage.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/localStorageConfig.js",
+          "type": "registry:file",
+          "target": "~/src/utils/localStorageConfig.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/payment.js",
+          "type": "registry:file",
+          "target": "~/src/utils/payment.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/price.js",
+          "type": "registry:file",
+          "target": "~/src/utils/price.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/propTypes.js",
+          "type": "registry:file",
+          "target": "~/src/utils/propTypes.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/rootElement.js",
+          "type": "registry:file",
+          "target": "~/src/utils/rootElement.js"
+        },
+        {
+          "path": "src/reactapp/src/utils/shipping.js",
+          "type": "registry:file",
+          "target": "~/src/utils/shipping.js"
+        }
+      ]
+    }
+  ]
+}

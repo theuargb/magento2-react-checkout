@@ -1,0 +1,1 @@
+{"id":"official.payment-method","version":"2.0.0","checkoutCompatibility":"^2.0.0","source":"friends-of-hyva/magento2-react-checkout@v2/checkout-payment-method","entries":[{"id":"official.payment-method.block","type":"slot","component":"./PaymentMethodBlock.jsx","slot":"checkout.main","order":500,"provides":"payment-method"}]}

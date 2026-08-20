@@ -1,18 +1,18 @@
 import React from 'react';
 import { bool, func, node, oneOf, string } from 'prop-types';
+import { Button as PrimitiveButton } from '@/components/ui/button';
 
 function Button({ children, click, variant, disable, size }) {
   return (
-    <button
-      className={`btn btn-${variant || 'primary'}  btn-size-${size || 'md'} ${
-        disable && 'opacity-50 pointer-events-none'
-      }`}
+    <PrimitiveButton
+      variant={{ success: 'default', warning: 'secondary', primary: 'default', secondary: 'secondary', danger: 'destructive' }[variant]}
+      size={{ sm: 'sm', md: 'default', lg: 'lg' }[size]}
       type="button"
       onClick={click}
       disabled={disable}
     >
       {children}
-    </button>
+    </PrimitiveButton>
   );
 }
 

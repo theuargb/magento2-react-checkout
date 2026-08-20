@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@hyva/react-checkout/*": ["src/*"]
+    }
+  },
+  "include": ["src"]
+}

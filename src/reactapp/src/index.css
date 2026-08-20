@@ -10,3 +10,10 @@
 @import url(tailwindcss/components/theming.css);
 
 @import "tailwindcss/utilities";
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  --primary: 217 91% 30%;
+  --radius: 0.5rem;
+}

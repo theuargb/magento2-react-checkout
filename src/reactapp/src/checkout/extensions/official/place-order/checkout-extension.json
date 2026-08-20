@@ -1,0 +1,1 @@
+{"id":"official.place-order","version":"2.0.0","checkoutCompatibility":"^2.0.0","source":"friends-of-hyva/magento2-react-checkout@v2/checkout-place-order","entries":[{"id":"official.place-order.block","type":"slot","component":"./PlaceOrderBlock.jsx","slot":"checkout.sidebar","order":400,"provides":"place-order"}]}
