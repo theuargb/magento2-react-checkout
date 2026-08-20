@@ -1,0 +1,1 @@
+{"id":"official.login","version":"2.0.0","checkoutCompatibility":"^2.0.0","source":"friends-of-hyva/magento2-react-checkout@v2/checkout-login","entries":[{"id":"official.login.block","type":"slot","component":"./LoginBlock.jsx","slot":"checkout.main","order":100,"provides":"login"}]}

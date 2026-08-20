@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "new-york",
+  "rsc": false,
+  "tsx": false,
+  "tailwind": {
+    "config": "tailwind.config.js",
+    "css": "src/index.css",
+    "baseColor": "slate",
+    "cssVariables": true
+  },
+  "iconLibrary": "heroicons",
+  "aliases": {
+    "components": "@/components",
+    "ui": "@/components/ui",
+    "lib": "@/lib",
+    "hooks": "@/hook",
+    "utils": "@/utils"
+  },
+  "registries": {
+    "@checkout": "https://raw.githubusercontent.com/friends-of-hyva/magento2-react-checkout/{tag}/registry.json"
+  }
+}

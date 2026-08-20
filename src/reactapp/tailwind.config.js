@@ -90,6 +90,6 @@ module.exports = {
       },
     },
   },
-  plugins: [forms],
+  plugins: [forms, require('tailwindcss-animate')],
   content: ['./src/**/*.jsx', '../view/frontend/templates/**/*.phtml'],
 };

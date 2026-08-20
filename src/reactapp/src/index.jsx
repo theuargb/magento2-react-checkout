@@ -1,9 +1,8 @@
 import React from 'react';
-import 'react-app-polyfill/ie11';
 import { createRoot } from 'react-dom/client';
 
 import RootElement from './utils/rootElement';
-import CheckoutForm from './components/CheckoutForm';
+import CheckoutRuntime from './checkout/runtime/CheckoutRuntime';
 import AppDataProvider from './context/App/AppDataProvider';
 import CartDataProvider from './context/Cart/CartDataProvider';
 import CheckoutFormProvider from './context/Form/CheckoutFormProvider';
@@ -15,7 +14,7 @@ function Checkout() {
     <AppDataProvider>
       <CartDataProvider>
         <CheckoutFormProvider>
-          <CheckoutForm />
+          <CheckoutRuntime />
         </CheckoutFormProvider>
       </CartDataProvider>
     </AppDataProvider>

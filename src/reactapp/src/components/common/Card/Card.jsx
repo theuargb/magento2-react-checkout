@@ -1,17 +1,18 @@
 import React from 'react';
 import { node, oneOf, string } from 'prop-types';
+import { Card as PrimitiveCard } from '@/components/ui/card';
 
 function Card({ children, bg, classes }) {
   return (
-    <div
-      className={`card w-full px-4 py-4 relative ${
+    <PrimitiveCard
+      className={`w-full relative ${
         bg === 'dark' ? 'bg-container' : ''
       } ${bg === 'darker' ? 'bg-container-darker' : ''} ${
         bg === 'white' ? 'bg-white' : ''
       } ${classes}`}
     >
       {children}
-    </div>
+    </PrimitiveCard>
   );
 }
 

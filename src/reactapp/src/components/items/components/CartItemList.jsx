@@ -21,33 +21,14 @@ function CartItemList() {
   };
 
   return (
-    <div className="py-4">
-      <div className="">
-        <table className="table w-full text-left">
-          <thead className="hidden text-left md:table-header-group">
-            <tr>
-              <th>{__('Item')}</th>
-              <th>{__('Qty')}</th>
-              <th>{__('Price')}</th>
-              <th className="hidden xl:table-cell">{__('Subtotal')}</th>
-              <th>
-                <span className="sr-only">{__('Actions')}</span>
-                &nbsp;
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            {cartItems.map((cartItem, index) => (
-              <CartItem
-                item={cartItem}
-                key={cartItem.id}
-                actions={{ handleQtyUpdate }}
-                isLastItem={index === cartItems.length - 1}
-              />
-            ))}
-          </tbody>
-        </table>
-      </div>
+    <div className="py-4 space-y-3">
+      {cartItems.map((cartItem) => (
+        <CartItem
+          item={cartItem}
+          key={cartItem.id}
+          actions={{ handleQtyUpdate }}
+        />
+      ))}
     </div>
   );
 }

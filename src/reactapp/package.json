@@ -1,6 +1,9 @@
 {
   "name": "hyva-react-checkout",
-  "version": "1.0.3",
+  "version": "2.0.0",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "description": "Highly Customizable Checkout for Magento 2, Built with React.",
   "repository": "local",
   "keywords": [
@@ -15,25 +18,39 @@
   "proxy": "https://demo.hyva.io",
   "dependencies": {
     "@heroicons/react": "^2.0.18",
+    "@radix-ui/react-alert-dialog": "^1.1.23",
+    "@radix-ui/react-checkbox": "^1.3.11",
+    "@radix-ui/react-collapsible": "^1.1.20",
+    "@radix-ui/react-dialog": "^1.1.23",
+    "@radix-ui/react-label": "^2.1.15",
+    "@radix-ui/react-radio-group": "^1.4.7",
+    "@radix-ui/react-select": "^2.3.7",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
     "formik": "^2.2.9",
     "lodash-es": "^4.17.21",
+    "lucide-react": "^1.33.0",
     "npm-run-all": "^4.1.5",
     "preact": "^10.14.1",
     "prop-types": "^15.8.1",
     "react": "^18.2.0",
-    "react-app-polyfill": "^3.0.0",
     "react-dom": "^18.2.0",
-    "react-scripts": "^5.0.1",
+    "tailwind-merge": "^3.6.0",
     "yup": "^1.1.1"
   },
   "scripts": {
-    "preinstall": "node scripts/configureCheckoutIntegrations",
-    "start": "npm run app:start",
-    "build": "react-app-rewired build",
-    "test": "react-app-rewired test",
-    "eject": "react-app-rewired eject",
+    "prestart": "npm run extensions:generate",
+    "prebuild": "npm run extensions:generate",
+    "extensions:generate": "node scripts/extensions/generateExtensionCatalog.js",
+    "extensions:test": "node --test scripts/extensions/generateExtensionCatalog.test.js",
+    "registry:generate": "node scripts/registry/generateRegistryManifest.js",
+    "registry:check": "npm run registry:generate && git diff --exit-code -- ../../registry.json",
+    "start": "vite",
+    "build": "vite build",
+    "test": "node --test scripts/**/*.test.js",
+    "test:production": "vite build && node --test scripts/**/*.test.js",
+    "assets:check": "npm run build && git diff --exit-code -- ../view/frontend/web/js/react-checkout.js ../view/frontend/web/js/react-checkout.js.map ../view/frontend/web/css/styles.css ../view/frontend/web/css/styles.css.map",
     "precommit": "lint-staged",
-    "app:start": "react-app-rewired start",
     "analyze": "source-map-explorer ../view/frontend/web/js/react-checkout.js"
   },
   "lint-staged": {
@@ -47,17 +64,16 @@
     "paymentMethodsRepo": "Add your payment methods here"
   },
   "eslintConfig": {
-    "extends": "react-app"
+    "extends": [
+      "airbnb",
+      "prettier"
+    ]
   },
   "browserslist": {
     "production": [
-      ">0.2%",
-      "ie 11",
-      "not dead",
-      "not op_mini all"
+      "defaults and not IE 11"
     ],
     "development": [
-      "ie 11",
       "last 1 chrome version",
       "last 1 firefox version",
       "last 1 safari version"
@@ -69,6 +85,9 @@
     "@babel/preset-env": "^7.21.5",
     "@babel/preset-react": "^7.18.6",
     "@tailwindcss/forms": "^0.5.3",
+    "@vitejs/plugin-react": "^6.1.0",
+    "autoprefixer": "^10.5.4",
+    "esbuild": "^0.28.2",
     "eslint": "^8.40.0",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-prettier": "^8.8.0",
@@ -84,8 +103,9 @@
     "postcss-loader": "^7.3.0",
     "postcss-nested": "^6.0.1",
     "prettier": "^2.8.8",
-    "react-app-rewired": "^2.2.1",
-    "react-dev-utils": "^12.0.1",
-    "source-map-explorer": "^2.5.3"
+    "source-map-explorer": "^2.5.3",
+    "tailwindcss": "^3.4.19",
+    "tailwindcss-animate": "^1.0.7",
+    "vite": "^8.2.2"
   }
 }

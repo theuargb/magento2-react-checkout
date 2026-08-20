@@ -53,6 +53,33 @@ To fully customize the checkout to your needs, either clone this repo, or use ht
 
 Read the full documentation here: https://friends-of-hyva.github.io/magento2-react-checkout/
 
+## Installable checkout components
+
+The official shadcn registry defines the checkout installation graph. The
+checked-in app is its materialized consumer; merchants add compatible registry
+items to `src/reactapp` before rebuilding the committed Magento assets.
+
+```
+cd src/reactapp
+npx shadcn@latest add @checkout/checkout-default
+npm run build
+```
+
+Registry source ownership follows shadcn: installed files belong to the
+merchant. Review later changes with `npx shadcn@latest add --diff ...` before
+choosing whether to merge or overwrite them. Third-party checkout extensions
+install into `src/checkout/extensions/<publisher>/<extension>` and are added to
+the bundle by `npm run extensions:generate`.
+
+Regenerate and verify the committed registry and Magento assets with:
+
+```
+cd src/reactapp
+npm run registry:generate
+npm run registry:check
+npm run assets:check
+```
+
 ## Configuration
 
 In the Magento Backend Configuration:
